@@ -1,0 +1,55 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Tower of Hanoi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🧠 Tower of Hanoi Game</h1>
+
+<div class="controls">
+<label>Disks:</label>
+
+<select id="diskSelect" onchange="changeDisk()">
+<option value="3">3</option>
+<option value="4" selected>4</option>
+<option value="5">5</option>
+<option value="6">6</option>
+</select>
+
+<button onclick="restartGame()">Restart</button>
+</div>
+
+<div class="info">
+Moves: <span id="moves">0</span>
+</div>
+
+<div class="container">
+
+<div class="tower" id="tower0" ondragover="allowDrop(event)" ondrop="drop(event)">
+<div class="rod"></div>
+</div>
+
+<div class="tower" id="tower1" ondragover="allowDrop(event)" ondrop="drop(event)">
+<div class="rod"></div>
+</div>
+
+<div class="tower" id="tower2" ondragover="allowDrop(event)" ondrop="drop(event)">
+<div class="rod"></div>
+</div>
+
+</div>
+
+<div id="popup" class="popup">
+<div class="box">
+<h2>🎉 You Won!</h2>
+<button onclick="restartGame()">Play Again</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
